@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Leaf & Line is an independent bookstore for thoughtful fiction, art, and ideas."
+    />
+    <title>Leaf & Line — Independent Booksellers</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="announcement" role="status">
+      <p>Free local delivery on orders over $40</p>
+      <a href="#newsletter">Join the reading list <span aria-hidden="true">→</span></a>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Leaf and Line home">
+        <span class="brand-leaf" aria-hidden="true">L</span>
+        <span>Leaf &amp; Line</span>
+      </a>
+
+      <button
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Open navigation"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#featured">New releases</a>
+        <a href="#featured">Bestsellers</a>
+        <a href="#categories">Browse</a>
+        <a href="#about">Our story</a>
+      </nav>
+
+      <button class="bag-button" type="button" aria-label="Shopping bag with 0 items">
+        <span aria-hidden="true">Bag</span>
+        <span class="bag-count" aria-label="0 items">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">The autumn collection · 2026</p>
+          <h1 id="hero-title">Find a story that <em>stays with you.</em></h1>
+          <p class="hero-description">
+            Thoughtfully chosen books for curious minds, slow evenings,
+            and all the places in between.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#featured">Browse new arrivals</a>
+            <button class="button button-text" type="button" data-scroll-to="search">
+              Search the shelves <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-display" aria-label="Featured book selection">
+          <div class="paper-panel" aria-hidden="true"></div>
+          <div class="book book-back">
+            <span class="book-kicker">ESSAYS</span>
+            <strong>Objects<br />of Wonder</strong>
+            <span class="book-author">Mina Rowe</span>
+          </div>
+          <article class="book book-main">
+            <div class="book-topline">
+              <span>A NOVEL</span>
+              <span>01</span>
+            </div>
+            <div class="book-art" aria-hidden="true">
+              <span class="sun"></span>
+              <span class="hill hill-one"></span>
+              <span class="hill hill-two"></span>
+            </div>
+            <strong class="book-title">The Light<br />We Keep</strong>
+            <span class="book-author">Elena Vale</span>
+          </article>
+          <div class="book book-front">
+            <span class="book-kicker">A FIELD GUIDE</span>
+            <strong>Small<br />Wild Things</strong>
+            <div class="botanical" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="book-author">Theo North</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="shelf-tools" id="categories" aria-label="Book discovery tools">
+        <form class="search-form" id="search" role="search">
+          <label for="book-search">Search titles or authors</label>
+          <div class="search-field">
+            <span aria-hidden="true">⌕</span>
+            <input
+              id="book-search"
+              name="book-search"
+              type="search"
+              placeholder="Try “Mina Rowe”"
+              autocomplete="off"
+            />
+            <button type="submit">Search</button>
+          </div>
+        </form>
+
+        <div class="category-list" role="group" aria-label="Filter books by category">
+          <button class="category-button is-active" type="button" data-category="All" aria-pressed="true">All books</button>
+          <button class="category-button" type="button" data-category="Fiction" aria-pressed="false">Fiction</button>
+          <button class="category-button" type="button" data-category="Essays" aria-pressed="false">Essays</button>
+          <button class="category-button" type="button" data-category="Nature" aria-pressed="false">Nature</button>
+          <button class="category-button" type="button" data-category="Art" aria-pressed="false">Art &amp; design</button>
+        </div>
+      </section>
+
+      <section class="featured" id="featured" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Curator's shelf</p>
+            <h2 id="featured-title">New &amp; noteworthy</h2>
+          </div>
+          <p id="result-count" aria-live="polite">5 books</p>
+        </div>
+
+        <div class="book-grid" id="book-grid">
+          <article class="product-card" data-category="Fiction" data-title="The Light We Keep" data-author="Elena Vale">
+            <button class="favorite-button" type="button" aria-label="Add The Light We Keep to saved books" aria-pressed="false">♡</button>
+            <div class="cover cover-coral">
+              <span class="cover-label">A NOVEL</span>
+              <div class="cover-sun" aria-hidden="true"></div>
+              <strong>The Light<br />We Keep</strong>
+              <span>Elena Vale</span>
+            </div>
+            <div class="product-details">
+              <p>Fiction</p>
+              <h3>The Light We Keep</h3>
+              <span class="author">Elena Vale</span>
+              <div class="product-meta"><strong>$26.00</strong><button type="button" class="add-button" aria-label="Add The Light We Keep to bag">Add to bag</button></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="Essays" data-title="Objects of Wonder" data-author="Mina Rowe">
+            <button class="favorite-button" type="button" aria-label="Add Objects of Wonder to saved books" aria-pressed="false">♡</button>
+            <div class="cover cover-blue">
+              <span class="cover-label">ESSAYS</span>
+              <div class="cover-rings" aria-hidden="true"><span></span><span></span><span></span></div>
+              <strong>Objects<br />of Wonder</strong>
+              <span>Mina Rowe</span>
+            </div>
+            <div class="product-details">
+              <p>Essays</p>
+              <h3>Objects of Wonder</h3>
+              <span class="author">Mina Rowe</span>
+              <div class="product-meta"><strong>$22.50</strong><button type="button" class="add-button" aria-label="Add Objects of Wonder to bag">Add to bag</button></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="Nature" data-title="Small Wild Things" data-author="Theo North">
+            <button class="favorite-button" type="button" aria-label="Add Small Wild Things to saved books" aria-pressed="false">♡</button>
+            <div class="cover cover-green">
+              <span class="cover-label">A FIELD GUIDE</span>
+              <div class="cover-botanicals" aria-hidden="true"><span></span><span></span><span></span></div>
+              <strong>Small<br />Wild Things</strong>
+              <span>Theo North</span>
+            </div>
+            <div class="product-details">
+              <p>Nature</p>
+              <h3>Small Wild Things</h3>
+              <span class="author">Theo North</span>
+              <div class="product-meta"><strong>$24.00</strong><button type="button" class="add-button" aria-label="Add Small Wild Things to bag">Add to bag</button></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="Art" data-title="A Room in Blue" data-author="June Calder">
+            <button class="favorite-button" type="button" aria-label="Add A Room in Blue to saved books" aria-pressed="false">♡</button>
+            <div class="cover cover-cream">
+              <span class="cover-label">ART &amp; DESIGN</span>
+              <div class="cover-window" aria-hidden="true"><span></span></div>
+              <strong>A Room<br />in Blue</strong>
+              <span>June Calder</span>
+            </div>
+            <div class="product-details">
+              <p>Art &amp; Design</p>
+              <h3>A Room in Blue</h3>
+              <span class="author">June Calder</span>
+              <div class="product-meta"><strong>$38.00</strong><button type="button" class="add-button" aria-label="Add A Room in Blue to bag">Add to bag</button></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="Fiction" data-title="The Orchard Hour" data-author="Samira Bell">
+            <button class="favorite-button" type="button" aria-label="Add The Orchard Hour to saved books" aria-pressed="false">♡</button>
+            <div class="cover cover-plum">
+              <span class="cover-label">A NOVEL</span>
+              <div class="cover-orchard" aria-hidden="true"><span></span><span></span><span></span></div>
+              <strong>The Orchard<br />Hour</strong>
+              <span>Samira Bell</span>
+            </div>
+            <div class="product-details">
+              <p>Fiction</p>
+              <h3>The Orchard Hour</h3>
+              <span class="author">Samira Bell</span>
+              <div class="product-meta"><strong>$28.00</strong><button type="button" class="add-button" aria-label="Add The Orchard Hour to bag">Add to bag</button></div>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-state" id="empty-state" hidden>No books match that search. Try another title or author.</p>
+      </section>
+
+      <section class="story-band" id="about" aria-labelledby="story-title">
+        <p class="section-kicker">A neighborhood library</p>
+        <h2 id="story-title">Books selected with care, shared with everyone.</h2>
+        <p>
+          We are an independent bookseller connecting readers with stories,
+          artists, and ideas worth keeping.
+        </p>
+        <a href="#newsletter">Meet the booksellers <span aria-hidden="true">→</span></a>
+      </section>
+
+      <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+        <div>
+          <p class="section-kicker">From our desk</p>
+          <h2 id="newsletter-title">The monthly reading letter.</h2>
+        </div>
+        <form class="newsletter-form">
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" type="email" placeholder="Email address" required />
+          <button type="submit">Subscribe <span aria-hidden="true">→</span></button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#top" aria-label="Leaf and Line home">
+        <span class="brand-leaf" aria-hidden="true">L</span>
+        <span>Leaf &amp; Line</span>
+      </a>
+      <p>Independent booksellers · Fiction &amp; ideas</p>
+      <p><span id="copyright-year"></span> Leaf &amp; Line</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
